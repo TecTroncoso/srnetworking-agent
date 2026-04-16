@@ -1,0 +1,8 @@
+# Ignorar absolutamente todo en la carpeta
+*
+
+# EXCEPCIONES: Archivos que SÍ se subirán a GitHub
+!.gitignore
+!README.md
+!main.js
+!.env.example
